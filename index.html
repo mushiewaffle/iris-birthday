@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 25th Birthday, Iris 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="confetti" id="confetti"></div>
+
+    <!-- Greeting Card -->
+    <div class="card-wrapper">
+        <!-- Front of Card -->
+        <div class="card front-card">
+            <div class="card-decoration top-decoration">
+                <span>💕</span>
+                <span>🌸</span>
+                <span>💕</span>
+            </div>
+            
+            <div class="card-content">
+                <h1 class="card-title">Happy 25th Birthday</h1>
+                <p class="card-subtitle">Iris 💕</p>
+                
+                <div class="heart-animation">
+                    <span class="floating-heart">💕</span>
+                    <span class="floating-heart">💕</span>
+                    <span class="floating-heart">💕</span>
+                </div>
+            </div>
+
+            <div class="card-decoration bottom-decoration">
+                <span>🌸</span>
+                <span>💕</span>
+                <span>🌸</span>
+            </div>
+
+            <button class="open-button" onclick="openCard()">Open Card 💌</button>
+        </div>
+
+        <!-- Inside of Card -->
+        <div class="card inside-card hidden">
+            <button class="back-button" onclick="closeCard()">← Back</button>
+
+            <div class="inside-content">
+                <h2>Dear Iris,</h2>
+                
+                <div class="message-section">
+                    <p>Happy 25th birthday to my Amazing, Sexy, and Kind girlfriend &lt;3</p>
+                    
+                    <div class="reasons-list">
+                        <div class="reason">
+                            <span class="reason-emoji">✨</span>
+                            <p>Amazing</p>
+                        </div>
+                        <div class="reason">
+                            <span class="reason-emoji">🔥</span>
+                            <p>Sexy</p>
+                        </div>
+                        <div class="reason">
+                            <span class="reason-emoji">💖</span>
+                            <p>Kind</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-section">
+                    <p class="section-title">Open your gifts:</p>
+                    <div class="button-group">
+                        <button class="gift-button" onclick="openGift(1)">📦 Gift 1</button>
+                        <button class="gift-button" onclick="openGift(2)">📦 Gift 2</button>
+                        <button class="gift-button" onclick="openGift(3)">📦 Gift 3</button>
+                        <button class="gift-button" onclick="openGift(4)">📦 Gift 4</button>
+                    </div>
+                    <div class="message-display" id="messageDisplay"></div>
+                </div>
+
+                <div class="closing-message">
+                    <p>Here's to celebrating your 25th birthday,</p>
+                    <p>in beautiful Santa Barbara. 🌊</p>
+                    <p class="signature">With all my love,<br>Kevin 💕</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Modal -->
+    <div class="gift-modal" id="giftModal" onclick="closeGift(event)">
+        <div class="gift-box" onclick="event.stopPropagation()">
+            <button class="gift-close" onclick="closeGift()">✕</button>
+            <div class="gift-content" id="giftContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
